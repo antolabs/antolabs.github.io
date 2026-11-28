@@ -502,26 +502,15 @@ html[data-theme-setting="dark"] #light-toggle-dark {
   }
 
   .publication-section-heading {
-    margin: 0 0 0.45rem;
+    margin: 0 0 0.9rem;
     color: var(--global-text-color);
     font-family: var(--font-serif);
     font-size: 1.35rem;
     font-weight: 500;
   }
 
-  .publication-metrics-note {
-    margin: 0 0 1.15rem;
-    color: var(--global-text-color-light);
-    font-size: 0.82rem;
-    line-height: 1.5;
-  }
-
   .publication-manuscripts {
     margin-bottom: 2.5rem;
-
-    .publication-section-heading {
-      margin-bottom: 0.9rem;
-    }
 
     .manuscript-list {
       padding: 0;
