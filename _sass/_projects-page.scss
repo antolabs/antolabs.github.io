@@ -367,9 +367,35 @@ html[data-theme="dark"] .research-card:hover {
 
   table {
     display: block;
+    width: max-content;
     max-width: 100%;
+    margin: 1.25rem 0 1.5rem;
     overflow-x: auto;
+    border-top: 1px solid var(--project-rule);
+    border-collapse: collapse;
+    color: var(--global-text-color);
     font-size: 0.88rem;
+    line-height: 1.5;
+
+    th,
+    td {
+      padding: 0.5rem 1.25rem 0.5rem 0.25rem;
+      border-bottom: 1px solid var(--project-rule);
+      font-size: inherit;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--project-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    th:last-child,
+    td:last-child {
+      padding-right: 0.25rem;
+    }
   }
 
   a {
@@ -507,12 +533,6 @@ html[data-theme="dark"] .project-body .project-demo video {
   border-top: 1px solid var(--project-rule);
 }
 
-@media (max-width: 991px) {
-  .project-simulation-gallery {
-    grid-template-columns: 1fr;
-  }
-}
-
 @media (max-width: 767px) {
   .projects-header {
     padding-top: 0.25rem;
@@ -522,7 +542,8 @@ html[data-theme="dark"] .project-body .project-demo video {
   .research-selected-grid,
   .project-media-grid,
   .project-overview,
-  .project-ongoing-list {
+  .project-ongoing-list,
+  .project-simulation-gallery {
     grid-template-columns: 1fr;
   }
 
