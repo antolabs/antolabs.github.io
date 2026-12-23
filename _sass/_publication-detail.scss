@@ -54,7 +54,19 @@
 
   .publication-detail-authors {
     font-size: 0.98rem;
+    margin-bottom: 0.15rem;
+
+    em {
+      font-style: normal;
+      font-weight: 600;
+    }
+  }
+
+  .publication-detail-author-note {
     margin-bottom: 0.55rem;
+    color: var(--global-text-color-light);
+    font-size: 0.78rem;
+    line-height: 1.5;
   }
 
   .publication-detail-keywords {

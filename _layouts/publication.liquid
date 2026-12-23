@@ -5,9 +5,18 @@ layout: default
 <article class="publication-detail">
   <a class="publication-back" href="{{ '/publications/' | relative_url }}">&larr; All publications</a>
   <header>
-    <p class="publication-detail-meta">{{ paper.journal | escape }} &middot; {{ paper.year }}</p>
+    <p class="publication-detail-meta">SCIE journal article</p>
     <h1>{{ paper.title | escape }}</h1>
-    <p class="publication-detail-authors">{{ paper.authors | join: ', ' | escape }}</p>
+    <p class="publication-detail-authors">
+      {%- if paper.authors_html -%}
+        {{ paper.authors_html }}
+      {%- else -%}
+        {{ paper.authors | join: ', ' | escape }}
+      {%- endif -%}
+    </p>
+    {% if paper.authors_html %}
+      <p class="publication-detail-author-note"><sup>&dagger;</sup> First author &middot; <sup>*</sup> Corresponding author</p>
+    {% endif %}
     <p class="publication-detail-meta">
       {{ paper.journal | escape -}}
       {%- if paper.volume %}, {{ paper.volume }}{% endif -%}
