@@ -69,4 +69,4 @@ check.call(html.css('h1').size == 1, 'CV needs one page heading')
 check.call(!rendered.match?(/Liquid (?:Exception|Error)|\{\{|\{%/), 'Unrendered template text')
 
 abort errors.join("\n") unless errors.empty?
-puts "CV OK: 4 core sections (Experience, Education, Research Output, Mentoring & Teaching); #{published} published SCIE papers; current PDF download valid."
+puts "CV OK: 4 core sections (Experience, Education, Research output, Mentoring & teaching); #{published} published SCIE papers; current PDF download valid."

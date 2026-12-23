@@ -11,7 +11,7 @@ This discovery index links to public research, teaching, project, and publicatio
 
 ## Core pages
 - [About]({{ '/' | absolute_url }}): Biography, current BiSTO focus, and researcher links.
-- [Research & Projects]({{ '/research/' | absolute_url }}): Generalizable AI methods for multiphysics design, research framework, and selected engineering case studies.
+- [Research & Projects]({{ '/research/' | absolute_url }}): Generalizable AI methods for multiphysics design, research framework, and selected engineering projects.
 - [Publications]({{ '/publications/' | absolute_url }}): 14 published SCIE journal articles (13 first author, 5 corresponding author), 2 under review manuscripts, 22 conference proceedings, abstracts, PDFs, and BibTeX/RIS citations.
 - [Curriculum Vitae]({{ '/cv/' | absolute_url }}): Full career timeline, education, mentoring, teaching, invited talks, patents, peer review service, and PDF CV download.
 - [ORCID](https://orcid.org/0000-0003-3141-4663): Canonical researcher identifier.
