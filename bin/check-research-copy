@@ -26,7 +26,7 @@ check.call(research.css('.research-direction-item, .research-pillars-compact').e
 check.call(research.at_css('img[src*="research_vision_loop"]'), 'Research page must display the closed-loop diagram')
 check.call(!research.text.match?(/\b51\s?%|5-bar\b/i), 'Research page must not publish unpublished BiSTO numbers')
 
-check.call(cv.at_css('#teaching') && cv.at_css('#teaching').text.include?('MSU Academy for Teaching'), 'CV page must include mentoring, teaching, and pedagogical training')
+check.call(cv.at_css('#teaching') && cv.at_css('#teaching').text.include?('Academy for Teaching'), 'CV page must include mentoring, teaching, and pedagogical training')
 check.call(!File.exist?('_site/teaching/index.html'), 'Standalone /teaching/ page should be removed in favor of CV Teaching & Mentoring')
 
 [

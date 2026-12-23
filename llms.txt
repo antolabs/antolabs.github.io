@@ -12,7 +12,7 @@ This discovery index links to public research, teaching, project, and publicatio
 ## Core pages
 - [About]({{ '/' | absolute_url }}): Biography, current BiSTO focus, and researcher links.
 - [Research & Projects]({{ '/research/' | absolute_url }}): Generalizable AI methods for multiphysics design, research framework, and selected engineering case studies.
-- [Publications (SCIE)]({{ '/publications/' | absolute_url }}): 14 published SCIE journal articles (13 first or co-first author, 5 corresponding author), 2 under review manuscripts, abstracts, PDFs, and BibTeX/RIS citations.
+- [Publications]({{ '/publications/' | absolute_url }}): 14 published SCIE journal articles (13 first or co-first author, 5 corresponding author), 2 under review manuscripts, 22 conference proceedings, abstracts, PDFs, and BibTeX/RIS citations.
 - [Curriculum Vitae]({{ '/cv/' | absolute_url }}): Full career timeline, education, mentoring, teaching, invited talks, patents, peer review service, and PDF CV download.
 - [ORCID](https://orcid.org/0000-0003-3141-4663): Canonical researcher identifier.
 - [Google Scholar](https://scholar.google.com/citations?user=YPq9l98AAAAJ): Citation profile.
@@ -34,8 +34,8 @@ This discovery index links to public research, teaching, project, and publicatio
 
 ## Teaching, mentoring & service summary
 - Mentoring at FRIB, Michigan State University: Primary or research mentor for 3 students (2 undergraduates, 1 graduate student) on induction heating validation and AI geometry optimization.
-- Teaching experience: Lecturer, Foundation of AI (International School on Beam Dynamics and Accelerator Technology, 2023); Instructor, Nuclear Comprehensive Design Project (UNIST, 2016); Teaching Assistant in Electromagnetics, Liquid Metal MHD, and Nuclear Engineering (UNIST, 2017 to 2021); MSU Academy for Teaching participant.
-- Credentials & service: Ph.D. in Nuclear Engineering and B.S. in Nuclear Engineering & Mechanical Engineering (UNIST); 35 conference presentations; 6 invited talks; 6 registered Korean patents; 1 registered software program; 32 journal peer reviews across Energy, International Communications in Heat and Mass Transfer, Annals of Nuclear Energy, Electronic Research Archive, and related journals.
+- Teaching experience: Lecturer, Foundation of AI (6th International School on Beam Dynamics and Accelerator Technology, ISBA, 2023); Instructor, Nuclear Comprehensive Design Project (UNIST, 2016); Teaching Assistant in Electromagnetics, Liquid Metal MHD, and Nuclear Engineering (UNIST, 2017 to 2021); MSU Academy for Teaching participant.
+- Credentials & service: Ph.D. in Nuclear Engineering and B.S. in Nuclear Engineering & Mechanical Engineering (UNIST); 22 conference proceedings; 11 conference presentations; 6 invited talks; 6 registered Korean patents; 1 registered software program; 33 journal peer reviews across Energy, International Communications in Heat and Mass Transfer, Annals of Nuclear Energy, Electronic Research Archive, and related journals.
 
 ## Projects
 {% assign ordered_projects = site.projects | sort: 'featured_order' %}

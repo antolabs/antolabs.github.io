@@ -3,8 +3,8 @@
 # Category sources do not independently verify every historical metric value.
 # jcr_year is the data year, not the release/publication year. Omit if unverified.
 source:
-  label: "CV (Nov 2026)"
-  pdf: "/assets/pdf/CV_GLee_261129.pdf"
+  label: "CV (Dec 2026)"
+  pdf: "/assets/pdf/CV_GLee_261223.pdf"
 
 category_sources:
   cv_aug_2026:

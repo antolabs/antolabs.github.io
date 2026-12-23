@@ -102,7 +102,7 @@ outcome: "Generated heat-exchanger flow paths targeting a more uniform susceptor
 
 **Peer-reviewed Journal**
 
-- **G. Lee**, T. Kim, Y. Kim, G. Kim, "Design and Analysis of an OLED Display Susceptor System Using Reinforcement Learning," _Journal of Korean Applied Artificial Intelligence_, 1(2), 1-6, 2025. [DOI](https://doi.org/10.23343/JAAI.2025.1.2.1)
+- **G. Lee**, T. Kim, Y. Kim, K. Kim, "Design and Analysis of an OLED Display Susceptor System Using Reinforcement Learning," _Journal of Korean Applied Artificial Intelligence_, 1(2), 1-6, 2025. [DOI](https://doi.org/10.23343/JAAI.2025.1.2.1)
 
 **Conferences**
 
