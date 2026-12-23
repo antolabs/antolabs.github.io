@@ -448,7 +448,7 @@ html[data-theme-setting="dark"] #light-toggle-dark {
 .publications-page {
   .publication-header {
     display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: end;
     gap: 1.5rem 2rem;
     margin-bottom: 2.25rem;
@@ -475,13 +475,32 @@ html[data-theme-setting="dark"] #light-toggle-dark {
   }
 
   .publication-stats {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 1rem 2.25rem;
     margin: 0;
     color: var(--global-text-color-light);
     font-size: 0.74rem;
     line-height: 1.35;
+
+    .publication-stat-caption {
+      margin: 0 0 0.6rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--global-divider-color);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .publication-stat-row {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: max-content;
+      gap: 0.85rem;
+    }
 
     .publication-stat {
       display: flex;
@@ -507,6 +526,23 @@ html[data-theme-setting="dark"] #light-toggle-dark {
     font-family: var(--font-serif);
     font-size: 1.35rem;
     font-weight: 500;
+  }
+
+  .publication-proceedings {
+    margin-top: 2.75rem;
+
+    ol.bibliography li.publication-entry.proceedings-entry {
+      padding-top: 0.7rem;
+      padding-bottom: 0.7rem;
+
+      .pub-number {
+        top: 0.88rem;
+      }
+
+      .author {
+        margin-bottom: 0;
+      }
+    }
   }
 
   .publication-manuscripts {
@@ -632,6 +668,10 @@ html[data-theme-setting="dark"] #light-toggle-dark {
       grid-template-columns: 1fr;
       gap: 1.25rem;
     }
+
+    .publication-stats {
+      justify-content: flex-start;
+    }
   }
 }
 
@@ -642,8 +682,15 @@ html[data-theme-setting="dark"] #light-toggle-dark {
 
   .publications-page {
     .publication-stats {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.85rem 0.75rem;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 1.1rem;
+
+      .publication-stat-row {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem 0.75rem;
+      }
     }
 
     .publications ol.bibliography li.publication-entry {

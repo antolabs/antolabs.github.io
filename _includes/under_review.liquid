@@ -1,7 +1,7 @@
 {% assign under_review = site.data.cv.publications.manuscripts | where: 'status', 'Under review' %}
 {% if under_review.size > 0 %}
   <section class="publication-manuscripts" aria-labelledby="under-review-heading">
-    <h2 class="publication-section-heading" id="under-review-heading">Under review</h2>
+    <h2 class="publication-section-heading" id="under-review-heading">Under review (SCIE)</h2>
     <ul class="manuscript-list">
       {% for manuscript in under_review %}
         <li class="publication-entry">

@@ -8,14 +8,25 @@ layout: default
 <div class="post publications-shell">
   <header class="post-header publication-header">
     <div class="publication-heading">
-      <p class="publication-kicker">SCIE Journals</p>
+      <p class="publication-kicker">SCIE journals and proceedings</p>
       <h1 class="post-title">Publications</h1>
     </div>
     <div class="publication-stats" aria-label="Publication counts">
-      <span class="publication-stat"><strong>{{ cv.publications.published }}</strong><span>Published SCIE</span></span>
-      <span class="publication-stat"><strong>{{ cv.publications.first_author }}</strong><span>First / co-first<sup>&dagger;</sup></span></span>
-      <span class="publication-stat"><strong>{{ cv.publications.corresponding_author }}</strong><span>Corresponding<sup>*</sup></span></span>
-      <span class="publication-stat"><strong>{{ cv.publications.jcr_q1 }}</strong><span>JCR Q1</span></span>
+      <div class="publication-stat-group" role="group" aria-labelledby="stat-scie-caption">
+        <p class="publication-stat-caption" id="stat-scie-caption">SCIE journal articles</p>
+        <div class="publication-stat-row">
+          <span class="publication-stat"><strong>{{ cv.publications.published }}</strong><span>Published</span></span>
+          <span class="publication-stat"><strong>{{ cv.publications.first_author }}</strong><span>First / co-first<sup>&dagger;</sup></span></span>
+          <span class="publication-stat"><strong>{{ cv.publications.corresponding_author }}</strong><span>Corresponding<sup>*</sup></span></span>
+          <span class="publication-stat"><strong>{{ cv.publications.jcr_q1 }}</strong><span>JCR Q1</span></span>
+        </div>
+      </div>
+      <div class="publication-stat-group" role="group" aria-labelledby="stat-proceedings-caption">
+        <p class="publication-stat-caption" id="stat-proceedings-caption">Conference</p>
+        <div class="publication-stat-row">
+          <span class="publication-stat"><strong>{{ cv.conferences.proceedings.size }}</strong><span>Proceedings</span></span>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -59,6 +70,32 @@ layout: default
           {% endfor %}
         </ol>
       </section>
+
+      {% assign proceedings = cv.conferences.proceedings %}
+      {% if proceedings.size > 0 %}
+        <section class="publication-proceedings" aria-labelledby="proceedings-heading">
+          <h2 class="publication-section-heading" id="proceedings-heading">Conference proceedings</h2>
+
+          <ol class="bibliography proceedings-list">
+            {% assign proc_num = proceedings.size %}
+            {% for item in proceedings %}
+              <li class="publication-entry proceedings-entry">
+                <span class="pub-number">{% if proc_num < 10 %}0{% endif %}{{ proc_num }}</span>
+                <div class="author">
+                  {% assign cite = item.citation | strip %}
+                  {% assign cite_last = cite | slice: -1, 1 %}
+                  {% if cite_last == '.' %}
+                    {% assign cite_size = cite | size | minus: 1 %}
+                    {% assign cite = cite | slice: 0, cite_size %}
+                  {% endif %}
+                  {{ cite | escape | replace: 'Lee, G.', '<em>Lee, G.</em>' }} ({{ item.year }})
+                </div>
+              </li>
+              {% assign proc_num = proc_num | minus: 1 %}
+            {% endfor %}
+          </ol>
+        </section>
+      {% endif %}
     </div>
   </article>
 </div>
