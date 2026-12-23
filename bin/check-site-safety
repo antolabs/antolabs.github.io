@@ -30,6 +30,61 @@ files.split("\0").uniq.each do |path|
   patterns.each { |label, pattern| errors << "#{label} pattern in #{path}" if content.match?(pattern) }
 end
 
+# Location metadata. Photos straight from a phone carry GPS coordinates in EXIF, and the image converter on the
+# build server copies EXIF into the WebP copies, so both the sources and the built files are checked.
+def tiff_blocks(data)
+  blocks = []
+  if data.start_with?("\xFF\xD8".b) # JPEG: EXIF sits in APP1 segments
+    from = 0
+    while (at = data.index("Exif\0\0".b, from))
+      blocks << data.byteslice(at + 6, 1_048_576)
+      from = at + 6
+    end
+  elsif data.start_with?('RIFF'.b) && data.byteslice(8, 4) == 'WEBP'.b # WebP: EXIF chunk
+    pos = 12
+    while pos + 8 <= data.bytesize
+      size = data.byteslice(pos + 4, 4).unpack1('V')
+      if data.byteslice(pos, 4) == 'EXIF'.b
+        body = data.byteslice(pos + 8, size) || ''.b
+        blocks << (body.start_with?("Exif\0\0".b) ? body.byteslice(6..) : body)
+      end
+      pos += 8 + size + (size & 1)
+    end
+  elsif data.start_with?("\x89PNG\r\n\x1A\n".b) # PNG: eXIf chunk
+    pos = 8
+    while pos + 12 <= data.bytesize
+      size = data.byteslice(pos, 4).unpack1('N')
+      blocks << data.byteslice(pos + 8, size) if data.byteslice(pos + 4, 4) == 'eXIf'.b
+      pos += 12 + size
+    end
+  elsif data.start_with?("II*\0".b) || data.start_with?("MM\0*".b) # TIFF
+    blocks << data
+  end
+  blocks.compact
+end
+
+def gps_tag?(tiff)
+  u16, u32 = case tiff.byteslice(0, 4)
+             when "II*\0".b then %w[v V]
+             when "MM\0*".b then %w[n N]
+             else return false
+             end
+  offset = tiff.byteslice(4, 4)&.unpack1(u32)
+  return false if offset.nil?
+  count = tiff.byteslice(offset, 2)&.unpack1(u16) || 0
+  count.times.any? { |i| tiff.byteslice(offset + 2 + 12 * i, 2)&.unpack1(u16) == 0x8825 } # GPSInfo pointer
+end
+
+image = /\.(?:jpe?g|png|webp|tiff?)\z/i
+image_paths = files.split("\0").uniq.select { |p| File.file?(p) && p.match?(image) }
+image_paths += Dir.glob('_site/**/*').select { |p| File.file?(p) && p.match?(image) }
+image_paths.uniq.each do |path|
+  data = File.binread(path)
+  if tiff_blocks(data).any? { |block| gps_tag?(block) } || data.include?('GPSLatitude'.b)
+    errors << "Location metadata (GPS) in image: #{path}. Remove the metadata from the file before publishing."
+  end
+end
+
 paths = %w[_site/index.html _site/research/index.html _site/cv/index.html _site/publications/index.html] + Dir['_site/projects/*/index.html']
 paths.each do |path|
   html = Nokogiri::HTML(File.read(path))
@@ -42,4 +97,4 @@ paths.each do |path|
   end
 end
 abort errors.uniq.join("\n") unless errors.empty?
-puts 'Site safety OK: working files excluded, no recognized credential patterns, no insecure assets or executable links on main/project pages.'
+puts 'Site safety OK: working files excluded, no recognized credential patterns, no location metadata in images, no insecure assets or executable links on main/project pages.'
