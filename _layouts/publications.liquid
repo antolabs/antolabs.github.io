@@ -12,20 +12,18 @@ layout: default
       <h1 class="post-title">Publications</h1>
     </div>
     <div class="publication-stats" aria-label="Publication counts">
-      <div class="publication-stat-group" role="group" aria-labelledby="stat-scie-caption">
-        <p class="publication-stat-caption" id="stat-scie-caption">SCIE journal articles</p>
-        <div class="publication-stat-row">
-          <span class="publication-stat"><strong>{{ cv.publications.published }}</strong><span>Published</span></span>
-          <span class="publication-stat"><strong>{{ cv.publications.first_author }}</strong><span>First / co-first<sup>&dagger;</sup></span></span>
-          <span class="publication-stat"><strong>{{ cv.publications.corresponding_author }}</strong><span>Corresponding<sup>*</sup></span></span>
-          <span class="publication-stat"><strong>{{ cv.publications.jcr_q1 }}</strong><span>JCR Q1</span></span>
-        </div>
+      <div class="publication-stat">
+        <strong>{{ cv.publications.published }}</strong>
+        <span class="publication-stat-label">Published SCIE articles</span>
+        <span class="publication-stat-sub">
+          <span>{{ cv.publications.first_author }} first author<sup>&dagger;</sup> &middot;</span>
+          <span>{{ cv.publications.corresponding_author }} corresponding<sup>*</sup> &middot;</span>
+          <span>{{ cv.publications.jcr_q1 }} in JCR Q1 journals</span>
+        </span>
       </div>
-      <div class="publication-stat-group" role="group" aria-labelledby="stat-proceedings-caption">
-        <p class="publication-stat-caption" id="stat-proceedings-caption">Conference</p>
-        <div class="publication-stat-row">
-          <span class="publication-stat"><strong>{{ cv.conferences.proceedings.size }}</strong><span>Proceedings</span></span>
-        </div>
+      <div class="publication-stat">
+        <strong>{{ cv.conferences.proceedings.size }}</strong>
+        <span class="publication-stat-label">Conference proceedings</span>
       </div>
     </div>
   </header>

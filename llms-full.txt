@@ -71,7 +71,7 @@ Pedagogical Training: Michigan State University Academy for Teaching (course des
 - {{ manuscript.title }}. {{ manuscript.authors }} Under review at {{ manuscript.journal }}; not a published journal article.{% if manuscript.doi %} Preprint: https://doi.org/{{ manuscript.doi }}{% endif %}
 {% endfor %}
 
-## Published SCIE Journal Articles ({{ site.data.publications.size }} total; {{ site.data.cv.publications.first_author }} first or co-first author; {{ site.data.cv.publications.corresponding_author }} corresponding author)
+## Published SCIE Journal Articles ({{ site.data.publications.size }} total; {{ site.data.cv.publications.first_author }} first author; {{ site.data.cv.publications.corresponding_author }} corresponding author)
 {% for paper in site.data.publications %}
 ### {{ forloop.index }}. {{ paper.title }} ({{ paper.year }})
 - Authors: {{ paper.authors | join: ', ' }}

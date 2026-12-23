@@ -485,21 +485,18 @@ html[data-theme-setting="dark"] #light-toggle-dark {
     font-size: 0.74rem;
     line-height: 1.35;
 
-    .publication-stat-caption {
-      margin: 0 0 0.6rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 1px solid var(--global-divider-color);
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+    .publication-stat-label {
+      color: var(--global-text-color);
+      font-size: 0.82rem;
+      font-weight: 500;
     }
 
-    .publication-stat-row {
-      display: grid;
-      grid-auto-flow: column;
-      grid-auto-columns: max-content;
-      gap: 0.85rem;
+    .publication-stat-sub {
+      font-size: 0.72rem;
+
+      > span {
+        white-space: nowrap;
+      }
     }
 
     .publication-stat {
@@ -513,7 +510,7 @@ html[data-theme-setting="dark"] #light-toggle-dark {
     strong {
       color: var(--global-text-color);
       font-family: var(--font-serif);
-      font-size: 1.85rem;
+      font-size: 2.3rem;
       font-weight: 500;
       line-height: 1;
       font-variant-numeric: tabular-nums;
@@ -682,15 +679,7 @@ html[data-theme-setting="dark"] #light-toggle-dark {
 
   .publications-page {
     .publication-stats {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 1.1rem;
-
-      .publication-stat-row {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 0.85rem 0.75rem;
-      }
+      gap: 1.1rem 1.75rem;
     }
 
     .publications ol.bibliography li.publication-entry {
