@@ -225,6 +225,8 @@
     color: #1e293b;
   }
 
+  // The swatches are canvas elements that assets/js/about-bisto.js fills with the colours of the animation (data-fill).
+  // The backgrounds here are the same colours for a page without the script.
   .bisto-swatch {
     width: 10px;
     height: 10px;

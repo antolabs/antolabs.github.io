@@ -1,4 +1,16 @@
 (() => {
+  // The legend swatches are painted as pixels. A browser that darkens pages on its own (Samsung Internet in dark mode,
+  // for example) recolours CSS backgrounds but leaves canvas and video pixels alone, so the swatches keep the colours
+  // of the animation they explain. Without this script the swatches show the same colours from the stylesheet.
+  if (typeof document.querySelectorAll === "function") {
+    document.querySelectorAll("canvas.bisto-swatch[data-fill]").forEach((canvas) => {
+      const context = typeof canvas.getContext === "function" ? canvas.getContext("2d") : null;
+      if (!context) return;
+      context.fillStyle = canvas.dataset.fill;
+      context.fillRect(0, 0, canvas.width, canvas.height);
+    });
+  }
+
   const video = document.getElementById("bisto-video");
   const button = document.querySelector(".bisto-toggle");
   if (!video || !button) return;

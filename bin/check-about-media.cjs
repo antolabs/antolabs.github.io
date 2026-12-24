@@ -256,8 +256,38 @@ async function check() {
   assert.ok(layout.indexOf(playerScript) > layout.indexOf('class="bisto-toggle"'), "Async initialization must follow the player DOM");
 
   vm.runInNewContext(source, { document: { getElementById: () => null, querySelector: () => null } });
+
+  // The legend swatches are painted as pixels, so a browser's forced dark mode cannot recolour them.
+  const styles = fs.readFileSync(path.join(__dirname, "../_sass/_about-page.scss"), "utf8");
+  const painted = [];
+  const swatches = [
+    ["solid", "#0b0e14"],
+    ["fluid", "#3b4cc0"],
+  ].map(([name, fill]) => {
+    assert.ok(
+      layout.includes(`<canvas class="bisto-swatch bisto-swatch-${name}" width="20" height="20" data-fill="${fill}"></canvas>`),
+      `Draw the ${name} swatch on a canvas with its colour in data-fill`
+    );
+    assert.ok(
+      new RegExp(`\\.bisto-swatch-${name} \\{\\s*background: ${fill};`).test(styles),
+      `Keep the ${name} colour in the stylesheet for a page without the script`
+    );
+    const context2d = {
+      fillStyle: "",
+      fillRect(...box) {
+        painted.push([this.fillStyle, ...box]);
+      },
+    };
+    return { width: 20, height: 20, dataset: { fill }, getContext: (kind) => (kind === "2d" ? context2d : null) };
+  });
+  vm.runInNewContext(source, { document: { getElementById: () => null, querySelector: () => null, querySelectorAll: () => swatches } });
+  assert.deepEqual(painted, [
+    ["#0b0e14", 0, 0, 20, 20],
+    ["#3b4cc0", 0, 0, 20, 20],
+  ]);
+
   console.log(
-    "About media OK: clean legend, dynamic pacing, stage/progress sync, native muted autoplay, manual pause, page restoration, policy rejection, and source recovery."
+    "About media OK: clean legend with painted swatches, dynamic pacing, stage/progress sync, native muted autoplay, manual pause, page restoration, policy rejection, and source recovery."
   );
 }
 
