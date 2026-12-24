@@ -5,9 +5,9 @@
    =========================================================================== */
 
 :root {
-  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-serif: "Newsreader", "Newsreader Fallback", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "JetBrains Mono Fallback", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --global-bg-color: #fbfbf9;
   --global-card-bg-color: #ffffff;
@@ -155,6 +155,29 @@ html[data-theme="dark"] ::selection {
 /* ===========================================================================
    Navbar: Fully opaque (no mobile/scroll bleed-through), 44px touch targets
    =========================================================================== */
+
+// The fixed navbar is 0.5rem of padding above and below, its tallest item, and a 1px border.
+// The tallest item is a 44px touch target. With a large reader font size it is the site name (2.3rem) or,
+// from 768px where the menu links sit in the bar, a link (2.35rem).
+// The theme reserved 56px, and assets/js/progress-bar.js then set the real height after the page had loaded,
+// which pushed everything down a few pixels. Reserving the real height from the start keeps the page still.
+body.fixed-top-nav {
+  padding-top: calc(1rem + 1px + max(44px, 2.3rem));
+}
+
+progress {
+  top: calc(1rem + 1px + max(44px, 2.3rem));
+}
+
+@media (min-width: 768px) {
+  body.fixed-top-nav {
+    padding-top: calc(1rem + 1px + max(44px, 2.35rem));
+  }
+
+  progress {
+    top: calc(1rem + 1px + max(44px, 2.35rem));
+  }
+}
 
 #navbar {
   background-color: var(--global-bg-color) !important;
@@ -382,7 +405,7 @@ html[data-theme-setting="dark"] #light-toggle-dark {
 }
 
 .editorial-lead {
-  max-width: 64ch;
+  max-width: 40.375em;
   margin: 0;
   color: var(--global-text-color-light);
   font-size: 1.02rem;

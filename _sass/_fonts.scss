@@ -1,0 +1,147 @@
+// Web fonts are served from this site (assets/fonts: the Latin subsets, plus two small Inter subsets; see assets/fonts/LICENSE.txt).
+// Inter and Newsreader are preloaded in _includes/head.liquid, so text rarely shows in another font first.
+// When it does, the fallback faces below are local fonts scaled to the same widths and heights,
+// so lines keep their breaks and nothing moves when the web font arrives.
+// Text column widths elsewhere are in em, not ch (one ch of Inter is 0.630859em), so they do not depend on the font that is showing.
+
+@mixin latin-range {
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+// Two characters on the site are outside the Latin file: the dagger of the author marks and the Greek mu.
+// These two Inter subsets hold them. A later rule is tried first, so the Latin file below stays the first choice,
+// and each of these files is fetched only on a page that shows such a character.
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/inter-greek.woff2") format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF,
+    U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../fonts/newsreader-latin.woff2") format("woff2");
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/newsreader-italic-latin.woff2") format("woff2");
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("../fonts/jetbrains-mono-latin.woff2") format("woff2");
+  @include latin-range;
+}
+
+// Fallbacks with matched metrics: local fonts scaled so that the site's own text is as wide and as tall as in the web font.
+// The size-adjust values were chosen on the built pages (15 pages, 5 widths): the body and heading values are the ones that
+// change the fewest line breaks when the web font replaces the fallback, the others are measured width ratios.
+// The overrides keep the web font's ascent and descent. The fallbacks cover the Latin range only, so arrows and subscript digits
+// still come from the system font as before. Until the two extra Inter files arrive, the dagger is drawn by the fallback
+// and Greek letters by the system font.
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Arial");
+  size-adjust: 107.12%;
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-style: normal;
+  font-weight: 500;
+  src: local("Arial");
+  size-adjust: 104.82%;
+  ascent-override: 92.42%;
+  descent-override: 23.01%;
+  line-gap-override: 0%;
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-style: normal;
+  font-weight: 600;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  size-adjust: 101.31%;
+  ascent-override: 95.62%;
+  descent-override: 23.81%;
+  line-gap-override: 0%;
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-style: normal;
+  font-weight: 700;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  size-adjust: 103.99%;
+  ascent-override: 93.16%;
+  descent-override: 23.2%;
+  line-gap-override: 0%;
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "Newsreader Fallback";
+  font-style: normal;
+  font-weight: 400 600;
+  src: local("Georgia");
+  size-adjust: 96%;
+  ascent-override: 76.56%;
+  descent-override: 27.6%;
+  line-gap-override: 0%;
+  @include latin-range;
+}
+
+@font-face {
+  font-family: "JetBrains Mono Fallback";
+  font-style: normal;
+  font-weight: 400 500;
+  src: local("Consolas");
+  size-adjust: 109.13%;
+  ascent-override: 93.47%;
+  descent-override: 27.49%;
+  line-gap-override: 0%;
+  @include latin-range;
+}
