@@ -108,6 +108,11 @@ table.table a:hover {
   }
 }
 
+// The skip link lands the main content just below the navbar (the fixed bar here, the stuck row of links on phones).
+#main-content {
+  scroll-margin-top: calc(1.5rem + 1px + max(44px, 2.35rem));
+}
+
 @media print {
   .skip-link,
   #progress,
@@ -156,19 +161,11 @@ html[data-theme="dark"] ::selection {
    Navbar: Fully opaque (no mobile/scroll bleed-through), 44px touch targets
    =========================================================================== */
 
-// The fixed navbar is 0.5rem of padding above and below, its tallest item, and a 1px border.
-// The tallest item is a 44px touch target. With a large reader font size it is the site name (2.3rem) or,
-// from 768px where the menu links sit in the bar, a link (2.35rem).
+// From 768px the navbar is fixed: 0.5rem of padding above and below, its tallest item, and a 1px border.
+// The tallest item is a 44px touch target, or with a large reader font size a link (2.35rem).
 // The theme reserved 56px, and assets/js/progress-bar.js then set the real height after the page had loaded,
 // which pushed everything down a few pixels. Reserving the real height from the start keeps the page still.
-body.fixed-top-nav {
-  padding-top: calc(1rem + 1px + max(44px, 2.3rem));
-}
-
-progress {
-  top: calc(1rem + 1px + max(44px, 2.3rem));
-}
-
+// Below 768px the header sits in the page flow (see the phone block further down), so nothing is reserved.
 @media (min-width: 768px) {
   body.fixed-top-nav {
     padding-top: calc(1rem + 1px + max(44px, 2.35rem));
@@ -243,14 +240,8 @@ html[data-theme="dark"] #navbar.scrolled {
 }
 
 /* Inline SVG Theme Toggle: Moon shown in light mode, Sun shown in dark mode */
-.navbar-mobile-actions {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  margin-left: auto;
-}
-
 .toggle-container {
+  display: flex;
   align-items: center;
   margin-left: 0.35rem;
 }
@@ -316,53 +307,132 @@ html[data-theme-setting="dark"] #light-toggle-dark {
   padding: 0;
 }
 
-.navbar-toggler {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0.5rem;
-  border: 0;
-  background: transparent;
-
-  .icon-bar {
-    margin-bottom: 4px;
-  }
-
-  .icon-bar:last-child {
-    margin-bottom: 0;
-  }
-}
-
+// Phones: the header sits in the page flow in two rows, the site name and then the four links with the theme toggle.
+// When the page scrolls, the name row leaves and the row of links stays at the top, so every page is always one tap away.
+// The header sticks with a negative offset equal to the name row: 0.5rem of navbar padding and the 2.25rem site name.
+// The line between the two rows is a shadow, which takes no height, so the links end up at the top edge on every
+// screen, within a rounding fraction (a 1px border is rounded to whole device pixels and would leave them above it).
 @media (max-width: 767.98px) {
+  body.fixed-top-nav {
+    padding-top: 0;
+  }
+
+  body > header {
+    position: sticky;
+    top: -2.75rem;
+    z-index: 1030;
+  }
+
+  // In the page flow, and the reference box for the theme toggle on the narrowest screens (last block below).
+  #navbar {
+    position: relative;
+    padding-bottom: 0;
+  }
+
+  .navbar .navbar-brand {
+    line-height: 1.75rem;
+  }
+
   #navbar .navbar-collapse {
-    background-color: var(--global-bg-color);
-    border-top: 1px solid var(--global-divider-color);
-    margin-top: 0.5rem;
-    padding: 0.5rem 0 0.75rem;
+    box-shadow: 0 -1px 0 var(--global-divider-color);
   }
 
   #navbar .navbar-nav {
-    text-align: left;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
   }
 
   #navbar .navbar-nav .nav-item .nav-link {
     display: flex;
     align-items: center;
+    justify-content: center;
+    min-width: 44px;
     min-height: 44px;
-    padding: 0.55rem 0.25rem;
-    font-size: 1rem;
-    border-bottom: 1px solid var(--global-divider-color);
+    padding: 0 0.25rem;
+    white-space: nowrap;
   }
 
-  #navbar .navbar-nav .nav-item:last-of-type .nav-link {
-    border-bottom: 0;
+  // The text of the first link starts where the site name starts. Its box reaches a little further left,
+  // which leaves room for the focus ring.
+  #navbar .navbar-nav .nav-item:first-child .nav-link {
+    justify-content: flex-start;
+    margin-left: -0.25rem;
+  }
+
+  // The mark of the current page sits under the word, as on wide screens, clear of the progress bar below the row.
+  // It is drawn as an underline of the text, so it is as wide as the word even where the link box is wider (CV).
+  #navbar .navbar-nav .nav-item.active > .nav-link {
+    text-decoration: underline;
+    text-decoration-color: var(--global-theme-color);
+    text-decoration-thickness: 2px;
+    text-decoration-skip-ink: none;
+    text-underline-offset: 0.55rem;
+  }
+
+  // The toggle is a 44px target around an 18px icon. Pull it right so the icon ends where the text column ends.
+  .toggle-container {
+    margin-left: 0;
+    margin-right: -13px;
+  }
+
+  // The stuck row touches the top and the right edge of the screen, so the focus ring is drawn inside the 44px box.
+  #navbar .nav-link:focus-visible,
+  #navbar .theme-toggle-btn:focus-visible {
+    outline-offset: -2px;
+  }
+
+  // The progress bar hangs under the header, wherever the header is.
+  progress {
+    position: absolute;
+    top: 100%;
+  }
+
+  // The stuck row is 44px of links and the 1px bottom border of the navbar.
+  #main-content {
+    scroll-margin-top: calc(45px + 0.5rem);
   }
 
   #back-to-top {
     display: none !important;
+  }
+}
+
+// The two blocks below use em, which a media query measures in the reader's own font size,
+// so they answer to a narrow screen and to a large font setting alike.
+
+// Narrow phones (under 360px at the usual 16px): slightly smaller links so the row still fits on one line.
+@media (max-width: 767.98px) and (max-width: 22.49em) {
+  #navbar .navbar-nav .nav-item .nav-link {
+    min-width: 40px;
+    padding: 0 0.125rem;
+    font-size: 0.85rem;
+  }
+
+  // Same room for the focus ring of the first link as on wider phones.
+  #navbar .navbar-nav .nav-item:first-child .nav-link {
+    margin-left: -0.25rem;
+    padding-left: 0.25rem;
+  }
+}
+
+// Too narrow for four links and the toggle on one line (under 320px at 16px): the toggle moves up beside the name.
+// The name row grows to 2.75rem, which is the 44px of the toggle at 16px, and the sticky offset grows with it.
+// With a larger font the row is taller than the toggle, so the toggle is centred in it.
+@media (max-width: 767.98px) and (max-width: 19.99em) {
+  body > header {
+    top: -3.25rem;
+  }
+
+  .navbar .navbar-brand {
+    line-height: 2.25rem;
+  }
+
+  .toggle-container {
+    position: absolute;
+    top: calc(0.5rem + (2.75rem - 44px) / 2);
+    right: calc(1rem - 13px);
+    margin: 0;
   }
 }
 

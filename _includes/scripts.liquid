@@ -30,44 +30,10 @@
   </script>
 {% endif %}
 
-<!-- Vanilla navbar drawer, scroll shadow, and dark table sync (zero jQuery / MDBootstrap) -->
+<!-- Navbar scroll shadow and dark table sync (zero jQuery / MDBootstrap) -->
 <script>
   (function () {
     var navbar = document.getElementById("navbar");
-    var toggler = navbar ? navbar.querySelector(".navbar-toggler") : null;
-    var drawer = document.getElementById("navbarNav");
-
-    function setDrawerOpen(open) {
-      if (!toggler || !drawer) return;
-      drawer.classList.toggle("show", open);
-      toggler.classList.toggle("collapsed", !open);
-      toggler.setAttribute("aria-expanded", String(open));
-    }
-
-    if (toggler && drawer) {
-      toggler.addEventListener("click", function () {
-        setDrawerOpen(!drawer.classList.contains("show"));
-      });
-
-      drawer.querySelectorAll(".nav-link").forEach(function (link) {
-        link.addEventListener("click", function () {
-          setDrawerOpen(false);
-        });
-      });
-
-      document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape" && drawer.classList.contains("show")) {
-          setDrawerOpen(false);
-          toggler.focus();
-        }
-      });
-
-      document.addEventListener("click", function (event) {
-        if (drawer.classList.contains("show") && navbar && !navbar.contains(event.target)) {
-          setDrawerOpen(false);
-        }
-      });
-    }
 
     if (navbar) {
       var updateShadow = function () {
@@ -75,6 +41,16 @@
       };
       updateShadow();
       window.addEventListener("scroll", updateShadow, { passive: true });
+
+      // On phones the name row scrolls away while the row of links stays at the top.
+      // When the Tab key moves focus to something in that hidden row, go to the top of the page so it is on screen.
+      // The links of the stuck row sit at the screen edge, give or take a rounding fraction,
+      // so only something more than 1px above the edge counts as hidden.
+      navbar.addEventListener("keyup", function (event) {
+        if (event.key !== "Tab") return;
+        var focused = document.activeElement;
+        if (focused && navbar.contains(focused) && focused.getBoundingClientRect().top < -1) window.scrollTo(0, 0);
+      });
     }
 
     document.addEventListener("DOMContentLoaded", function () {
