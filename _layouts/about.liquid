@@ -27,12 +27,13 @@ layout: default
           {% endfor %}
         </div>
 
-        <nav class="about-profile-links" aria-label="Academic profiles">
+        <nav class="about-profile-links" aria-label="Profiles and contact">
           <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="external noopener">Google Scholar</a>
           <a href="https://orcid.org/{{ site.data.socials.orcid_id }}" target="_blank" rel="external noopener">ORCID</a>
           <a href="https://www.scopus.com/authid/detail.uri?authorId={{ site.data.socials.scopus_id }}" target="_blank" rel="external noopener">Scopus</a>
           <a href="https://www.researchgate.net/profile/{{ site.data.socials.research_gate_profile }}/" target="_blank" rel="external noopener">ResearchGate</a>
           <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="external noopener">LinkedIn</a>
+          <a href="mailto:{{ cv.email }}">Email</a>
           <a class="about-cv-link" href="{{ cv_pdf_path }}" download="{{ cv.source_pdf }}">CV (PDF)</a>
         </nav>
       </div>
