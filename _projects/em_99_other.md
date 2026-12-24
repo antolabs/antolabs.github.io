@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Electromagnetic pumps and MHD generators"
-description: DC electromagnetic pump designs for sodium fast reactors and heavy-ion accelerators, and MHD generator analysis for power generation
+description: DC electromagnetic pump designs for sodium fast reactors and heavy ion accelerators, and MHD generator analysis for power generation
 importance: 99
 category: Electromagnetic devices
 year: "2014 - 2021"
@@ -16,17 +16,17 @@ detail_summary_label: Research scope
 detail_summary: "Liquid metal circulation and magnetohydrodynamic power generation design studies."
 contribution: "Designed and analyzed electromagnetic pumps and investigated magnetohydrodynamic generator performance."
 evidence: "Modeling & prototype development"
-outcome: "Coupled electromagnetic and flow analysis for liquid-metal transport and power-generation systems."
+outcome: "Coupled electromagnetic and flow analysis for liquid metal transport and power generation systems."
 ---
 
 <div class="project-overview">
   <section class="project-overview-purpose" aria-labelledby="project-purpose">
     <h2 id="project-purpose">Purpose</h2>
-    <p>This work investigates liquid-metal circulation for reactor and accelerator systems, together with magnetohydrodynamic (MHD) power generation from conductive flows.</p>
+    <p>This work investigates liquid metal circulation for reactor and accelerator systems, together with magnetohydrodynamic (MHD) power generation from conductive flows.</p>
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
-    <p>Coupled electromagnetic and flow models compare pump geometries and generator operating conditions. The studies cover sodium and lithium circulation and Faraday-type plasma generators.</p>
+    <p>Coupled electromagnetic and flow models compare pump geometries and generator operating conditions. The studies cover sodium and lithium circulation and Faraday type plasma generators.</p>
   </section>
 </div>
 
@@ -43,15 +43,15 @@ outcome: "Coupled electromagnetic and flow analysis for liquid-metal transport a
 
 ### Sodium fast reactor applications
 
-I designed and analyzed rectangular, cylindrical, and helical-type DC electromagnetic pumps for liquid sodium circulation, in design studies for the coolant test loop of a prototype Gen-IV sodium-cooled fast reactor. I compared the pump geometries and analyzed their magnetic flux density, current distribution, and Lorentz force.
+I designed and analyzed rectangular, cylindrical, and helical type DC electromagnetic pumps for liquid sodium circulation, in design studies for the coolant test loop of a prototype Gen IV sodium cooled fast reactor. I compared the pump geometries and analyzed their magnetic flux density, current distribution, and Lorentz force.
 
-### Heavy-ion accelerator applications
+### Heavy ion accelerator applications
 
-I optimized a rectangular DC electromagnetic pump for liquid lithium circulation in a heavy-ion accelerator. In the numerical analysis, the pump reached a developed pressure of 1.5 MPa at a flow rate of 6 cm³/s, for forming the liquid lithium films used in uranium charge stripping.
+I optimized a rectangular DC electromagnetic pump for liquid lithium circulation in a heavy ion accelerator. In the numerical analysis, the pump reached a developed pressure of 1.5 MPa at a flow rate of 6 cm³/s, for forming the liquid lithium films used in uranium charge stripping.
 
 ## MHD generators (2018-2021)
 
-I numerically investigated Faraday-type MHD generators for combined MHD-turbine power generation, including a design study for a 10 kW generator and nitrogen-plasma flow analysis. The work examined electromagnetic, flow, and geometric parameters.
+I numerically investigated Faraday type MHD generators for combined MHD and turbine power generation, including a design study for a 10 kW generator and nitrogen plasma flow analysis. The work examined electromagnetic, flow, and geometric parameters.
 
 <div class="row justify-content-center">
     <div class="col-sm-10">
@@ -59,7 +59,7 @@ I numerically investigated Faraday-type MHD generators for combined MHD-turbine 
     </div>
 </div>
 <div class="caption">
-    Faraday-type MHD generator: schematic with De Laval nozzle (left) and power density distribution (right)
+    Faraday type MHD generator: schematic with De Laval nozzle (left) and power density distribution (right)
 </div>
 
 ## Selected publications

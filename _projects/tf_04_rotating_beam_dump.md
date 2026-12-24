@@ -27,7 +27,7 @@ scope_note: Upgrade beyond 50 kW, targeting 100 kW primary beam power by 2028.
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
-    <p>The project integrates thermal-hydraulic design with radiation, sealing, manufacturing, and installation requirements. I perform thermal-fluid, structural, and electromagnetic simulations.</p>
+    <p>The project integrates thermal hydraulic design with radiation, sealing, manufacturing, and installation requirements. I perform thermal fluid, structural, and electromagnetic simulations.</p>
   </section>
 </div>
 
@@ -42,7 +42,7 @@ scope_note: Upgrade beyond 50 kW, targeting 100 kW primary beam power by 2028.
   <div class="project-ongoing-list">
     <section aria-labelledby="ongoing-bisto">
       <h3 id="ongoing-bisto">BiSTO</h3>
-      <p>Binary Surrogate-based Topology Optimization uses AI to search solid-fluid layouts for the cooling channels and checks each design with physics-based simulation.</p>
+      <p>Binary Surrogate-based Topology Optimization uses AI to search layouts of solid and fluid for the cooling channels and checks each design with physics based simulation.</p>
     </section>
     <section aria-labelledby="ongoing-surrogate">
       <h3 id="ongoing-surrogate">Deep learning surrogate</h3>

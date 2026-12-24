@@ -4,7 +4,7 @@ title: FRIB static beam dump AI optimization
 description: Global and local AI search with thermal model evaluation and 3D verification for static beam dump design.
 img: assets/img/frib_beam_dump/fig_temperature_comparison.png
 importance: 1
-category: Thermo-fluid devices
+category: Thermal fluid devices
 year: "2023 - 2026"
 body_class: "project-view"
 footer_static: true
@@ -28,11 +28,11 @@ outcome: "72% higher average power handling capability than the existing design 
 <div class="project-overview">
   <section class="project-overview-purpose" aria-labelledby="project-purpose">
     <h2 id="project-purpose">Purpose</h2>
-    <p>The FRIB static beam dump absorbs intense heat from a heavy-ion beam. This study supports the upgrade from <span class="text-nowrap">20 kW</span> to <span class="text-nowrap">50 kW</span> by finding a geometry that limits localized hot spots across different beam sizes.</p>
+    <p>The FRIB static beam dump absorbs intense heat from a heavy ion beam. This study supports the upgrade from <span class="text-nowrap">20 kW</span> to <span class="text-nowrap">50 kW</span> by finding a geometry that limits localized hot spots across different beam sizes.</p>
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
-    <p>A genetic algorithm (GA) explores the overall geometry, then reinforcement learning (RL) refines the surface. A two-dimensional finite-difference thermal model evaluates candidate designs, followed by separate three-dimensional finite-element verification in COMSOL.</p>
+    <p>A genetic algorithm (GA) explores the overall geometry, then reinforcement learning (RL) refines the surface. A 2D finite difference thermal model evaluates candidate designs, followed by separate 3D finite element verification in COMSOL.</p>
   </section>
 </div>
 
@@ -64,18 +64,18 @@ Starting from the GA design, the RL agent adjusts **34 surface design points** u
 
 ## Numerical verification and outcome
 
-The optimized design is then checked with a separate 3D finite-element model, so the temperatures differ from the 2D values in the animations. Across the three representative beam sizes, the highest predicted temperature falls from **688.5 °C to 324.9 °C**, below the **350 °C design limit**.
+The optimized design is then checked with a separate 3D finite element model, so the temperatures differ from the 2D values in the animations. Across the three representative beam sizes, the highest predicted temperature falls from **688.5 °C to 324.9 °C**, below the **350 °C design limit**.
 
 <div class="row justify-content-center">
     <div class="col-12">
-        {% include figure.liquid loading="lazy" path="assets/img/frib_beam_dump/fig_temperature_comparison.png" zoomable=true alt="3D finite-element temperature comparison of the original and optimized static beam dump for three beam sizes" title="3D finite-element temperature comparison" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/frib_beam_dump/fig_temperature_comparison.png" zoomable=true alt="3D finite element temperature comparison of the original and optimized static beam dump for three beam sizes" title="3D finite element temperature comparison" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    3D finite-element verification: original design (left) and optimized design (right) under the same three beam conditions.
+    3D finite element verification: original design (left) and optimized design (right) under the same three beam conditions.
 </div>
 
-In simulation, the optimized design has **72% higher average power-handling capability** than the existing design, which supports the 50 kW upgrade.
+In simulation, the optimized design has **72% higher average power handling capability** than the existing design, which supports the 50 kW upgrade.
 
 ---
 

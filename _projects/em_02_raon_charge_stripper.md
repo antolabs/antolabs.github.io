@@ -15,15 +15,15 @@ summary: "MHD circulator development and experimental characterization of liquid
 detail_intro: "I worked on electromagnetic circulation and charge stripper design, combining multiphysics analysis with experimental characterization."
 detail_summary_label: Prototype study
 detail_summary: "Liquid lithium film formation characterized for a prototype heavy ion charge stripper."
-contribution: "Worked on electromagnetic circulation and charge-stripper design, combining multiphysics analysis with experimental characterization."
+contribution: "Worked on electromagnetic circulation and charge stripper design, combining multiphysics analysis with experimental characterization."
 evidence: "Prototype & experimental work"
-outcome: "Characterized liquid-lithium film formation for a prototype heavy-ion charge stripper."
+outcome: "Characterized liquid lithium film formation for a prototype heavy ion charge stripper."
 ---
 
 <div class="project-overview">
   <section class="project-overview-purpose" aria-labelledby="project-purpose">
     <h2 id="project-purpose">Purpose</h2>
-    <p>RAON's prototype charge stripper requires a thin liquid-lithium film to reach the target uranium charge state. This study addresses film formation and the maintenance burden of a heavy MHD circulator.</p>
+    <p>RAON's prototype charge stripper requires a thin liquid lithium film to reach the target uranium charge state. This study addresses film formation and the maintenance burden of a heavy MHD circulator.</p>
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
@@ -33,7 +33,7 @@ outcome: "Characterized liquid-lithium film formation for a prototype heavy-ion 
 
 ## System requirements
 
-The RAON design targets a uranium beam charge-state increase from **34+ to 79+** to reach 200 MeV/u, which requires a **22 μm liquid-lithium film**. The conventional MHD circulator weighed **340 kg**, so a lighter design was needed for maintenance.
+The RAON design targets a uranium beam charge state increase from **34+ to 79+** to reach 200 MeV/u, which requires a **22 μm liquid lithium film**. The conventional MHD circulator weighed **340 kg**, so a lighter design was needed for maintenance.
 
 ## Circulator and film system
 
@@ -48,15 +48,15 @@ The RAON design targets a uranium beam charge-state increase from **34+ to 79+**
 
 ### MHD circulator optimization
 
-- Helical-type MHD design with Sm₂Co₁₇ permanent magnets
-- Single-direction magnet arrangement to reduce weight
+- Helical type MHD design with Sm₂Co₁₇ permanent magnets
+- Single direction magnet arrangement to reduce weight
 - SUS316 body for compatibility with lithium
-- Finite-element simulation in COMSOL and ANSYS Maxwell
+- Finite element simulation in COMSOL and ANSYS Maxwell
 
-### Charge-stripper system
+### Charge stripper system
 
 - Nozzle with a 0.7 mm diameter and a 34° angle
-- Laser thickness measurement in place of the electron-gun method
+- Laser thickness measurement in place of the electron gun method
 - Curved deflector to limit lithium droplet contamination
 
 ## Results
@@ -67,7 +67,7 @@ The RAON design targets a uranium beam charge-state increase from **34+ to 79+**
     </div>
 </div>
 <div class="caption">
-    Experimental test loop (left) and the liquid-lithium film formed in the loop (right)
+    Experimental test loop (left) and the liquid lithium film formed in the loop (right)
 </div>
 
 | Parameter          | Conventional |     Redesigned      |
@@ -78,7 +78,7 @@ The RAON design targets a uranium beam charge-state increase from **34+ to 79+**
 
 - Formed a **22 μm** lithium film at 107 A input current
 - **94%** weight reduction, which makes maintenance easier
-- Laser-based thickness measurement replaces the electron-gun method
+- Laser thickness measurement replaces the electron gun method
 - Reached the film thickness required for a **79+** uranium charge state
 
 ---

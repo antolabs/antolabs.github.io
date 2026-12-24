@@ -20,7 +20,7 @@ summary: "A single body DC pump concept designed for liquid metal circulation an
 detail_intro: "I designed a 3D printable DC electromagnetic pump and analyzed its coupled electromagnetic and fluid performance."
 detail_summary_label: Simulation result
 detail_summary: "52% lower current demand than a helical pump at matched pressure and flow rate."
-contribution: "Designed a 3D-printable DC electromagnetic pump and analyzed its coupled electromagnetic and fluid performance."
+contribution: "Designed a 3D printable DC electromagnetic pump and analyzed its coupled electromagnetic and fluid performance."
 evidence: "Simulation result"
 outcome: "52% lower simulated current demand than a helical pump at matched pressure and flow rate."
 ---
@@ -28,11 +28,11 @@ outcome: "52% lower simulated current demand than a helical pump at matched pres
 <div class="project-overview">
   <section class="project-overview-purpose" aria-labelledby="project-purpose">
     <h2 id="project-purpose">Purpose</h2>
-    <p>Direct-current (DC) electromagnetic pumps circulate liquid metals, such as liquid sodium in fast-reactor systems, without mechanical impellers. This study addresses the high input current and multi-part manufacturing requirements of conventional helical pumps.</p>
+    <p>Direct current (DC) electromagnetic pumps circulate liquid metals, such as liquid sodium in fast reactor systems, without mechanical impellers. This study addresses the high input current and multipart manufacturing requirements of conventional helical pumps.</p>
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
-    <p>A single-body concept for metal 3D printing combines opposing magnets and multiple force-generating flow segments. Coupled electromagnetic and flow simulations compare the design with a helical-pump baseline.</p>
+    <p>A single body concept for metal 3D printing combines opposing magnets and multiple force generating flow segments. Coupled electromagnetic and flow simulations compare the design with a helical pump baseline.</p>
   </section>
 </div>
 
@@ -44,7 +44,7 @@ outcome: "52% lower simulated current demand than a helical pump at matched pres
     </div>
 </div>
 <div class="caption">
-    A conventional helical-type EM pump requires a brazing process and special coatings
+    A conventional helical type EM pump requires a brazing process and special coatings
 </div>
 
 ## Pump design
@@ -55,21 +55,21 @@ outcome: "52% lower simulated current demand than a helical pump at matched pres
     </div>
 </div>
 <div class="caption">
-    3D-printable EM pump design and working principle
+    3D printable EM pump design and working principle
 </div>
 
-### Lorentz-force configuration
+### Lorentz force configuration
 
 - Opposing magnets concentrate the magnetic flux around the flow paths
-- Several force-generating segments raise the pressure step by step from inlet to outlet
-- 67% of the current passes through the high-flux region
+- Several force generating segments raise the pressure step by step from inlet to outlet
+- 67% of the current passes through the high flux region
 
 ### Design for additive manufacturing
 
 - Sized for the 180 mm × 180 mm build area of commercial 3D printers
 - 45° ceiling angles remove the need for support structures
-- Semi-cylindrical channels with a 5 mm diameter for Lorentz-force generation
-- Single-piece build with no brazed joints
+- Semicylindrical channels with a 5 mm diameter for Lorentz force generation
+- Single piece build with no brazed joints
 
 ## Simulation results
 
@@ -82,15 +82,15 @@ outcome: "52% lower simulated current demand than a helical pump at matched pres
     MHD simulation results: magnetic flux density distribution (top) and pressure distribution (bottom)
 </div>
 
-| Parameter          |  Helical-type   |    3D-printable     |
+| Parameter          |  Helical type   |    3D printable     |
 | :----------------- | :-------------: | :-----------------: |
 | Developed pressure |    10.5 bar     |    **10.5 bar**     |
 | Input current      |      684 A      |  **330 A (-52%)**   |
 | Size (mm)          | 123 × 195 × 405 | **166 × 195 × 106** |
 
-- **52%** lower simulated current demand than the helical-type pump at matched pressure and flow rate
-- Compact single-body concept designed for metal 3D printing
-- The numerical model agrees with published helical-pump experimental data within 12%
+- **52%** lower simulated current demand than the helical type pump at matched pressure and flow rate
+- Compact single body concept designed for metal 3D printing
+- The numerical model agrees with published helical pump experimental data within 12%
 - In the simulation, the maximum temperature near the magnets was **288 °C**, below the **350 °C** magnet limit
 
 Fabrication and experimental testing of the pump are planned as future work.

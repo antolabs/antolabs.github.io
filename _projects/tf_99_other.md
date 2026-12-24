@@ -3,7 +3,7 @@ layout: project
 title: "Thermal and structural engineering at FRIB"
 description: Thermal and structural analysis of post target shielding, plasma chamber, charge selector, and target systems at FRIB
 importance: 99
-category: Thermo-fluid devices
+category: Thermal fluid devices
 year: "2024 - 2026"
 body_class: "project-view"
 footer_static: true
@@ -11,10 +11,10 @@ card_title: "Thermal and structural engineering at FRIB"
 institution: "FRIB"
 project_group: "Thermal fluid engineering"
 summary: "Thermal and structural analysis of beam intercepting devices, shielding, and target systems."
-detail_intro: "I performed thermal-fluid and structural analyses to support design reviews, set operating limits, and qualify devices at FRIB."
+detail_intro: "I performed thermal fluid and structural analyses to support design reviews, set operating limits, and qualify devices at FRIB."
 detail_summary_label: Engineering studies
-detail_summary: "Simulation studies and experimental comparisons for shielding, plasma-chamber, charge-selector, and target systems."
-contribution: "Performed thermal-fluid and structural analyses to support design reviews, set operating limits, and qualify devices."
+detail_summary: "Simulation studies and experimental comparisons for shielding, plasma chamber, charge selector, and target systems."
+contribution: "Performed thermal fluid and structural analyses to support design reviews, set operating limits, and qualify devices."
 evidence: "Engineering analysis & validation"
 outcome: "Simulation evidence and experimental comparisons supporting FRIB device design and operation."
 ---
@@ -22,52 +22,52 @@ outcome: "Simulation evidence and experimental comparisons supporting FRIB devic
 <div class="project-overview">
   <section class="project-overview-purpose" aria-labelledby="project-purpose">
     <h2 id="project-purpose">Purpose</h2>
-    <p>Beam-intercepting devices, shielding, and target systems require thermal management and structural assessment as FRIB increases beam power.</p>
+    <p>Beam intercepting devices, shielding, and target systems require thermal management and structural assessment as FRIB increases beam power.</p>
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
-    <p>Heat-deposition inputs inform thermal-fluid and stress models. Cross-code comparisons and, where available, measurements help assess operating limits and assembly conditions.</p>
+    <p>Heat deposition inputs inform thermal fluid and stress models. Cross code comparisons and, where available, measurements help assess operating limits and assembly conditions.</p>
   </section>
 </div>
 
-## Post-target shielding (2025-2026)
+## Post target shielding (2025-2026)
 
-As FRIB increases beam power, the post-target shielding (PTS) needs an optimized cooling-channel design and thermal stress analysis. The heat distribution calculated from PHITS Monte Carlo simulations was coupled with COMSOL to minimize stress and develop a practical design for field implementation.
+As FRIB increases beam power, the post target shielding (PTS) needs an optimized cooling channel design and thermal stress analysis. The heat distribution calculated from PHITS Monte Carlo simulations was coupled with COMSOL to minimize stress and develop a practical design for field implementation.
 
 <div class="row justify-content-center">
     <div class="col-sm-10">
-        {% include figure.liquid loading="lazy" path="assets/img/project/tf_other/pts_thermal.png" zoomable=true alt="PTS Thermal-Structural Analysis" title="PTS Thermal-Structural Analysis" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/project/tf_other/pts_thermal.png" zoomable=true alt="PTS Thermal and Structural Analysis" title="PTS Thermal and Structural Analysis" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Post-target shielding analysis: cooling channel geometry, temperature distribution, and von Mises stress
+    Post target shielding analysis: cooling channel geometry, temperature distribution, and von Mises stress
 </div>
 
 ## Plasma chamber (2025-2026)
 
-Thermal and structural analyses in ANSYS and COMSOL were compared to assess RF-power thermal limits. Transient analysis also evaluated the temperature and assembly time needed for interference fitting of the cooling-channel components.
+Thermal and structural analyses in ANSYS and COMSOL were compared to assess RF power thermal limits. Transient analysis also evaluated the temperature and assembly time needed for interference fitting of the cooling channel components.
 
 <div class="project-media-grid">
     <div>
         {% include figure.liquid loading="lazy" path="assets/img/project/tf_other/plasmachamber.png" zoomable=true alt="Plasma Chamber Temperature Comparison" title="Plasma Chamber Temperature Comparison" class="img-fluid rounded z-depth-1" %}
-        <p class="caption">Plasma-chamber temperature predictions compared between ANSYS and COMSOL.</p>
+        <p class="caption">Plasma chamber temperature predictions compared between ANSYS and COMSOL.</p>
     </div>
     <figure class="project-demo">
-        <video data-project-animation controls muted loop playsinline preload="metadata" width="640" height="480" poster="{{ '/assets/img/project/tf_other/plasma-chamber-fitting-poster.webp' | relative_url }}" aria-label="Plasma chamber interference-fitting thermal analysis" aria-describedby="plasma-fitting-caption">
+        <video data-project-animation controls muted loop playsinline preload="metadata" width="640" height="480" poster="{{ '/assets/img/project/tf_other/plasma-chamber-fitting-poster.webp' | relative_url }}" aria-label="Plasma chamber interference fitting thermal analysis" aria-describedby="plasma-fitting-caption">
             <source src="{{ '/assets/video/plasma-chamber-fitting.mp4' | relative_url }}" type="video/mp4">
             Your browser does not support embedded video.
         </video>
-        <figcaption class="caption" id="plasma-fitting-caption">Transient temperature during the interference-fitting analysis.</figcaption>
+        <figcaption class="caption" id="plasma-fitting-caption">Transient temperature during the interference fitting analysis.</figcaption>
     </figure>
 </div>
 
-## Low-power charge selector (2025-2026)
+## Low power charge selector (2025-2026)
 
-I performed transient and stationary thermal simulations of the low-power charge selector (LPCS) to determine power limits based on thermal stress. I compared the simulations with measured temperatures to estimate the beam power deposited on the drift tube.
+I performed transient and stationary thermal simulations of the low power charge selector (LPCS) to determine power limits based on thermal stress. I compared the simulations with measured temperatures to estimate the beam power deposited on the drift tube.
 
 <div class="project-media-grid">
     <figure class="project-demo">
-        <video data-project-animation controls muted loop playsinline preload="metadata" width="640" height="480" poster="{{ '/assets/img/project/tf_other/lpcs-transient-poster.webp' | relative_url }}" aria-label="Low-power charge selector transient thermal analysis" aria-describedby="lpcs-transient-caption">
+        <video data-project-animation controls muted loop playsinline preload="metadata" width="640" height="480" poster="{{ '/assets/img/project/tf_other/lpcs-transient-poster.webp' | relative_url }}" aria-label="Low power charge selector transient thermal analysis" aria-describedby="lpcs-transient-caption">
             <source src="{{ '/assets/video/lpcs-transient.mp4' | relative_url }}" type="video/mp4">
             Your browser does not support embedded video.
         </video>
@@ -81,7 +81,7 @@ I performed transient and stationary thermal simulations of the low-power charge
 
 ## Target system (2024-2025)
 
-I performed system-level thermal analysis for the graphite-based rotating target, including the effects of thermal radiation on the target door cooling and flow rate requirements. Simulations and experiments were conducted to evaluate the thermal conductance and operational limits of the bearing system.
+I performed system level thermal analysis for the graphite based rotating target, including the effects of thermal radiation on the target door cooling and flow rate requirements. Simulations and experiments were conducted to evaluate the thermal conductance and operational limits of the bearing system.
 
 <div class="row justify-content-center">
     <div class="col-sm-10">

@@ -12,18 +12,18 @@ card_title: "AI anomaly detection for the KOMAC linac"
 institution: "KAERI"
 project_group: "AI fault detection"
 summary: "An LSTM autoencoder for early detection of anomalies in quadrupole magnet operation."
-detail_intro: "I applied AI anomaly detection to KOMAC accelerator operating data as part of the intelligent-operation research program."
+detail_intro: "I applied AI anomaly detection to KOMAC accelerator operating data as part of the intelligent operation research program."
 detail_summary_label: Study result
-detail_summary: "Early anomaly signatures in five of ten historical voltage-fault cases, 30.7-286.6 minutes before the recorded voltage fault."
-contribution: "Applied AI anomaly detection to KOMAC accelerator operating data as part of the intelligent-operation research program."
-evidence: "Operational-data study"
-outcome: "Detected early anomaly signatures in five of ten historical voltage-fault cases, 30.7-286.6 minutes before the recorded voltage fault."
+detail_summary: "Early anomaly signatures in five of ten historical voltage fault cases, 30.7-286.6 minutes before the recorded voltage fault."
+contribution: "Applied AI anomaly detection to KOMAC accelerator operating data as part of the intelligent operation research program."
+evidence: "Operational data study"
+outcome: "Detected early anomaly signatures in five of ten historical voltage fault cases, 30.7-286.6 minutes before the recorded voltage fault."
 ---
 
 <div class="project-overview">
   <section class="project-overview-purpose" aria-labelledby="project-purpose">
     <h2 id="project-purpose">Purpose</h2>
-    <p>KOMAC's 100-MeV proton linac relies on drift-tube quadrupole (DTQ) magnets to focus the beam. This study investigates whether historical operating data contain early signs of degradation before conventional voltage-fault alarms.</p>
+    <p>KOMAC's 100 MeV proton linac relies on drift tube quadrupole (DTQ) magnets to focus the beam. This study investigates whether historical operating data contain early signs of degradation before conventional voltage fault alarms.</p>
   </section>
   <section class="project-overview-approach" aria-labelledby="project-approach">
     <h2 id="project-approach">Approach</h2>
@@ -42,7 +42,7 @@ outcome: "Detected early anomaly signatures in five of ten historical voltage-fa
     DTQ magnet structure (left) and failed DTQ after enamel wire corrosion (right)
 </div>
 
-## Anomaly-detection workflow
+## Anomaly detection workflow
 
 <div class="row justify-content-center">
     <div class="col-sm-7">
@@ -55,15 +55,15 @@ outcome: "Detected early anomaly signatures in five of ten historical voltage-fa
 
 ### Deep learning model
 
-- LSTM autoencoder for time-series anomaly detection
+- LSTM autoencoder for time series anomaly detection
 - 6.5 years of historical operating data (2017-2023)
-- Resistance computed from the voltage-to-current ratio
+- Resistance computed from the ratio of voltage to current
 - Anomaly threshold at an MSE loss of 0.125
 
 ### Early anomaly detection
 
 - Learn normal operational patterns through reconstruction
-- Detect anomalies before threshold-based alarms trigger
+- Detect anomalies before threshold alarms trigger
 - Assess whether early detection can support preventive maintenance
 
 ## Retrospective evaluation
@@ -80,12 +80,12 @@ outcome: "Detected early anomaly signatures in five of ten historical voltage-fa
 | Metric                                   |        Value         |
 | :--------------------------------------- | :------------------: |
 | Reported overall accuracy                |       **92%**        |
-| Voltage-fault cases detected             |     **5 of 10**      |
+| Voltage fault cases detected             |     **5 of 10**      |
 | Early detection range (detected cases)   | **30.7 - 286.6 min** |
 | Mean early detection (detected cases)    |    **166.4 min**     |
 | False alarms in normal operating periods |  **2 of 76 (2.6%)**  |
 
-These results come from a retrospective analysis of historical operating data. Detection time is counted from the anomaly-score threshold crossing to the recorded voltage fault.
+These results come from a retrospective analysis of historical operating data. Detection time is counted from the anomaly score threshold crossing to the recorded voltage fault.
 
 ---
 
