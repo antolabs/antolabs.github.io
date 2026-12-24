@@ -17,7 +17,7 @@ appointments:
     year: "Dec 2023 - Present"
     description:
       - "Developed BiSTO (Binary Surrogate-based Topology Optimization), an AI framework combining surrogate guided topology search, solver verification, and geometric connectivity constraints for turbulent cooling channel design."
-      - "Lead the overall fabrication and installation effort for the FRIB Rotating Beam Dump, coordinating specialists in materials, systems engineering, thermomechanics, and radiation, with implementation targeted for 2028."
+      - "Lead the FRIB Rotating Beam Dump project, coordinating specialists in materials, systems engineering, thermomechanics, and radiation, with implementation targeted for 2028."
       - "Developed a hybrid genetic algorithm and reinforcement learning approach for FRIB static beam dump design optimization, increasing simulated average power handling capability by 72% over the existing design."
       - "Developed a CNN and MLP surrogate for rotating beam dump thermal limits (2.8% mean error against FEM in cross validation; millisecond scale inference)."
   - title: "Postdoctoral Researcher"
