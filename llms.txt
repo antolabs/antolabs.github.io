@@ -45,9 +45,9 @@ This discovery index links to public research, teaching, project, and publicatio
 
 ## Citation guidance
 - Cite published SCIE articles using their DOI and canonical citation string (or BibTeX/RIS links below).
-- Do not cite under-review manuscripts as published journal articles; cite public preprints only with their explicit preprint DOI and status.
+- Do not cite manuscripts under review as published journal articles; cite public preprints only with their explicit preprint DOI and status.
 
-## Under-review manuscripts
+## Manuscripts under review
 {% assign manuscripts = site.data.cv.publications.manuscripts | where: 'status', 'Under review' %}
 {% for manuscript in manuscripts %}
 - {{ manuscript.title }}. {{ manuscript.authors }} Under review at {{ manuscript.journal }}; not a published journal article.{% if manuscript.doi %} [Public preprint](https://doi.org/{{ manuscript.doi }}){% endif %}
@@ -66,7 +66,7 @@ This discovery index links to public research, teaching, project, and publicatio
 - [PDF]({{ paper.pdf | absolute_url }})
 - [BibTeX]({{ '/publications/' | append: paper.id | append: '/citation.bib' | absolute_url }})
 {% endfor %}
-## Other peer-reviewed journal publication
+## Other peer reviewed journal publication
 {% for item in site.data.cv.publications.other %}
 - {{ item.title }} ({{ item.year }}). {{ item.authors }} {{ item.journal }}.
 {% endfor %}

@@ -65,7 +65,7 @@ Pedagogical Training: Michigan State University Academy for Teaching (course des
 - Scope / Result: {{ project.detail_summary_label }}: {{ project.detail_summary }}
 {% endfor %}
 
-## Under-Review Manuscripts
+## Manuscripts Under Review
 {% assign manuscripts = site.data.cv.publications.manuscripts | where: 'status', 'Under review' %}
 {% for manuscript in manuscripts %}
 - {{ manuscript.title }}. {{ manuscript.authors }} Under review at {{ manuscript.journal }}; not a published journal article.{% if manuscript.doi %} Preprint: https://doi.org/{{ manuscript.doi }}{% endif %}
@@ -86,7 +86,7 @@ Pedagogical Training: Michigan State University Academy for Teaching (course des
 - Abstract: {{ paper.abstract }}
 {% endfor %}
 
-## Other Peer-Reviewed Journal Publications
+## Other Peer Reviewed Journal Publications
 {% for item in site.data.cv.publications.other %}
 - ({{ item.year }}) {{ item.authors }} {{ item.title }}. {{ item.journal }}.
 {% endfor %}

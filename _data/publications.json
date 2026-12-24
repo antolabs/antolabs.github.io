@@ -40,7 +40,7 @@
       "ai",
       "thermal"
     ],
-    "summary": "Hybrid genetic algorithm and soft actor-critic (SAC) deep reinforcement learning redesign of the FRIB static beam dump for 20 kW to 50 kW operation, increasing simulated average power-handling capability by 72%."
+    "summary": "Hybrid genetic algorithm and soft actor critic (SAC) deep reinforcement learning redesign of the FRIB static beam dump for 20 kW to 50 kW operation, increasing simulated average power handling capability by 72%."
   },
   {
     "id": "lee2026conceptual",
@@ -74,7 +74,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Solo-authored conceptual design of a 3D-printable DC electromagnetic pump using opposing permanent magnets, achieving 10.5 bar simulated developed pressure at 330 A (52% less input current than a helical pump)."
+    "summary": "Solo authored conceptual design of a 3D printable DC electromagnetic pump using opposing permanent magnets, achieving 10.5 bar simulated developed pressure at 330 A (52% less input current than a helical pump)."
   },
   {
     "id": "kim2025deep",
@@ -117,7 +117,7 @@
     "topics": [
       "ai"
     ],
-    "summary": "LSTM autoencoder anomaly detection for KOMAC LINAC drift-tube quadrupole power supplies, detecting early anomaly signatures in five of ten historical voltage-fault cases, 30.7 to 286.6 minutes before the recorded voltage fault."
+    "summary": "LSTM autoencoder anomaly detection for KOMAC LINAC drift tube quadrupole power supplies, detecting early anomaly signatures in five of ten historical voltage fault cases, 30.7 to 286.6 minutes before the recorded voltage fault."
   },
   {
     "id": "lee2024design",
@@ -161,7 +161,7 @@
       "ai",
       "thermal"
     ],
-    "summary": "Deep reinforcement learning initialization for printed-circuit heat exchanger (PCHE) topology optimization, improving simulated heat transfer by 14.8% over conventional topology optimization and validated with metal 3D printing."
+    "summary": "Deep reinforcement learning initialization for printed circuit heat exchanger (PCHE) topology optimization, improving simulated heat transfer by 14.8% over conventional topology optimization and validated with metal 3D printing."
   },
   {
     "id": "lee2023dual",
@@ -199,7 +199,7 @@
     "topics": [
       "thermal"
     ],
-    "summary": "Dual-fluid topology optimization for a 3D-printable printed-circuit heat exchanger (PCHE), achieving up to 66% higher simulated heat transfer rate than a conventional PCHE at identical pumping power."
+    "summary": "Dual fluid topology optimization for a 3D printable printed circuit heat exchanger (PCHE), achieving up to 66% higher simulated heat transfer rate than a conventional PCHE at identical pumping power."
   },
   {
     "id": "kang2023experimental",
@@ -272,7 +272,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Numerical analysis of a 3000 K Faraday-type nitrogen plasma MHD generator with a de Laval nozzle for cogeneration, quantifying electrical output scaling with velocity, magnetic flux density, and geometry."
+    "summary": "Numerical analysis of a 3000 K Faraday type nitrogen plasma MHD generator with a de Laval nozzle for cogeneration, quantifying electrical output scaling with velocity, magnetic flux density, and geometry."
   },
   {
     "id": "lee2020variable",
@@ -308,7 +308,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Parametric ANSYS MHD analysis of a 10 kW plasma flue-gas generator (3000 K) for fossil power plant bi-plant cogeneration, establishing design scaling with magnetic flux density, velocity, and geometry."
+    "summary": "Parametric ANSYS MHD analysis of a 10 kW plasma flue gas generator (3000 K) for combined MHD and turbine power generation in fossil power plants, establishing design scaling with magnetic flux density, velocity, and geometry."
   },
   {
     "id": "lee2019mathematical",
@@ -343,7 +343,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Analytical and numerical MHD optimization of a rectangular liquid-sodium circulation system (2 kPa, 0.02 m3/s at 499 K) for a Gen-IV SFR active decay heat removal system, finding minimum current of 3976 A at 0.037 T."
+    "summary": "Analytical and numerical MHD optimization of a rectangular liquid sodium circulation system (2 kPa, 0.02 m3/s at 499 K) for a Gen IV SFR active decay heat removal system, finding minimum current of 3976 A at 0.037 T."
   },
   {
     "id": "lee2018magnetohydrodynamics",
@@ -379,7 +379,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Numerical design optimization of a helical MHD liquid-sodium pump (10 kPa, 0.005 m3/s at 468.75 K) for a 150 MWe Gen-IV SFR decay heat removal loop, reducing required current to 352 A at 0.466 T."
+    "summary": "Numerical design optimization of a helical MHD liquid sodium pump (10 kPa, 0.005 m3/s at 468.75 K) for a 150 MWe Gen IV SFR decay heat removal loop, reducing required current to 352 A at 0.466 T."
   },
   {
     "id": "lee2018numerical",
@@ -415,7 +415,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Numerical electromagnetic force and end-effect analysis of a rectangular DC electromagnetic pump using Sm2Co17 magnets for a 200 C liquid lithium loop (6 cm3/s, 1.5 MPa) in a heavy-ion accelerator."
+    "summary": "Numerical electromagnetic force and end effect analysis of a rectangular DC electromagnetic pump using Sm2Co17 magnets for a 200 C liquid lithium loop (6 cm3/s, 1.5 MPa) in a heavy ion accelerator."
   },
   {
     "id": "lee2018magnetic",
@@ -450,7 +450,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Magnetic-field optimization of a Sm2Co17 permanent-magnet and ferromagnetic yoke system for a helical DC electromagnetic pump (10 kPa, 0.005 m3/s at 226 C) in a Gen-IV SFR loop, achieving 0.848 T average channel flux density."
+    "summary": "Magnetic field optimization of a Sm2Co17 permanent magnet and ferromagnetic yoke system for a helical DC electromagnetic pump (10 kPa, 0.005 m3/s at 226 C) in a Gen IV SFR loop, achieving 0.848 T average channel flux density."
   },
   {
     "id": "lee2017design",
@@ -484,7 +484,7 @@
     "topics": [
       "mhd"
     ],
-    "summary": "Equivalent-circuit and numerical design plus fabrication of a rectangular DC conduction electromagnetic pump (3 L/min, 0.05 bar at 300 C) for a liquid sodium and CO2 reaction experimental loop."
+    "summary": "Equivalent circuit and numerical design plus fabrication of a rectangular DC conduction electromagnetic pump (3 L/min, 0.05 bar at 300 C) for a liquid sodium and CO2 reaction experimental loop."
   },
   {
     "id": "lee2017numerical",
