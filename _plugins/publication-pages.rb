@@ -37,7 +37,7 @@ module PublicationDiscovery
     {
       '@context' => 'https://schema.org', '@type' => 'CollectionPage',
       '@id' => publication_url('/publications/#collection'), 'url' => publication_url('/publications/'),
-      'name' => 'Publications (SCIE) | Geunhyeong Lee', 'about' => { '@id' => publication_url('/#person') },
+      'name' => 'Publications | Geunhyeong Lee', 'about' => { '@id' => publication_url('/#person') },
       'mainEntity' => {
         '@type' => 'ItemList', 'numberOfItems' => papers.size,
         'itemListElement' => papers.each_with_index.map do |paper, index|
