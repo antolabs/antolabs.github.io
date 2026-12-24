@@ -210,6 +210,7 @@
     padding: 0.24rem 0.6rem;
     border: 1px solid #d5dfe4;
     border-radius: 4px;
+    // Sass writes white with alpha as hsla(0, 0%, 100%, 0.94). The extra CSS pass in jekyll-minifier broke that, so it is off in _config.yml.
     background: rgba(255, 255, 255, 0.94);
     color: #1e293b;
     font-size: 0.72rem;

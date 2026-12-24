@@ -239,6 +239,8 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
+  # Sass already writes compressed CSS. The second pass rewrote hsla(0, 0%, ...) as hsla(0, 0, ...), which browsers drop.
+  compress_css: false
   compress_javascript: false # set to false since we are using terser as the js minifier
   # Citation downloads and discovery indexes are plain text, not minifiable HTML.
   exclude: ["robots.txt", "llms.txt", "llms-full.txt", "publications/*/citation.bib", "publications/*/citation.ris", "assets/js/search/*.js"]
