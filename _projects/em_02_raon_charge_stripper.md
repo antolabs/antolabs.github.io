@@ -87,7 +87,7 @@ The RAON design targets a uranium beam charge-state increase from **34+ to 79+**
 
 **SCIE**
 
-- T.U. Kang<sup>†</sup>, **G. Lee**<sup>†</sup>, H.R. Kim, "Experimental characterization of the flowline of a lithium film formed using an electromagnetic thruster for a RAON prototype charge stripper," _Nuclear Engineering and Design_, 412, 112481, 2023. [DOI](https://doi.org/10.1016/j.nucengdes.2023.112481) (<sup>†</sup>equal contribution)
+- T.U. Kang<sup>†</sup>, **G. Lee**<sup>†</sup>, H.R. Kim, "Experimental characterization of the flowline of a lithium film formed using an electromagnetic thruster for a RAON prototype charge stripper," _Nuclear Engineering and Design_, 412, 112481, 2023. [DOI](https://doi.org/10.1016/j.nucengdes.2023.112481) (<sup>†</sup> First author)
 
 ---
 
